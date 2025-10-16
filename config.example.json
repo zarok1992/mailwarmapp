@@ -1,0 +1,25 @@
+{
+    "global": {
+        "daily_base_quota": 10,
+        "daily_growth_percent": 50,
+        "max_daily_quota": 500
+    },
+    "accounts": [
+        {
+            "name": "my-gmail-account",
+            "provider": "gmail",
+            "credentials_file": "credentials.json",
+            "token_file": "token_gmail_my-gmail-account.json",
+            "contacts_file": "contacts_my_gmail.csv"
+        },
+        {
+            "name": "my-outlook-account",
+            "provider": "outlook",
+            "client_id": "YOUR_CLIENT_ID",
+            "client_secret": "YOUR_CLIENT_SECRET",
+            "tenant": "common",
+            "sender_email": "you@yourdomain.com",
+            "contacts_file": "contacts_my_outlook.csv"
+        }
+    ]
+}
